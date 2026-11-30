@@ -523,11 +523,11 @@
     "@enonic-types/core" "8.1.4"
 
 "@enonic-types/lib-app@^8":
-  version "8.1.2"
-  resolved "https://registry.yarnpkg.com/@enonic-types/lib-app/-/lib-app-8.1.2.tgz#45b5be0681116d7ab8096c2119cef7ef0e198897"
-  integrity sha512-PDoSGuvhgwzZ3CVtJ1PxXcSODARIElhZRsdqJ1Ter4zsiqQggforzWlJHDw36ixd5VZ9XJEVHKRfuOPfFD5vyw==
+  version "8.1.4"
+  resolved "https://registry.yarnpkg.com/@enonic-types/lib-app/-/lib-app-8.1.4.tgz#6baeb6e8a23c106b28625adfec103927e449f468"
+  integrity sha512-+VbMfP1quH+lz3ZNBJB1BzhN5Av4vctV+Eb1AT9bjIukpBvLbD7CiXay0q19EyQfgNFb5WGS8W6NnL6Xxdk1uA==
   dependencies:
-    "@enonic-types/core" "8.1.2"
+    "@enonic-types/core" "8.1.4"
 
 "@enonic-types/lib-auth@^8":
   version "8.1.2"
