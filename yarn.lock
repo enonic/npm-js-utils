@@ -544,9 +544,9 @@
     "@enonic-types/core" "8.1.2"
 
 "@enonic-types/lib-event@^8":
-  version "8.1.2"
-  resolved "https://registry.yarnpkg.com/@enonic-types/lib-event/-/lib-event-8.1.2.tgz#76d05c7d854cc5b2c94d365220d282c5d18e4b91"
-  integrity sha512-gUdJUGz5CWIOhu4NAvl+Q3OhuFWC14UG/FAZ+vgV0WekOZXb96DnZgtOuNWZwdVeEx495QtJiNsasECM4Uns8A==
+  version "8.1.4"
+  resolved "https://registry.yarnpkg.com/@enonic-types/lib-event/-/lib-event-8.1.4.tgz#e4cf2a87af252fa2900d2725c478904af4d969f7"
+  integrity sha512-RObZ0Z8nEAlWQIusKSKHdyHTcgtHxB6EkHZQcQvNqBXpRiNwqU9n4yykLcbh0R8lnoistLxRUEZJBHNutzCipg==
 
 "@enonic-types/lib-io@^8":
   version "8.1.3"
